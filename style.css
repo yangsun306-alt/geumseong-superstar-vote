@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+:root { font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #171923; background: #f3f4f6; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+.page { max-width: 720px; margin: 0 auto; padding: 24px 16px 36px; }
+.hero { position: relative; overflow: hidden; text-align: center; color: white; background: linear-gradient(135deg,#111827,#273449 65%,#624b25); border-radius: 24px; padding: 42px 20px 38px; box-shadow: 0 16px 36px #10182824; }
+.hero:after { content: "★"; position: absolute; right: 25px; top: 10px; color: #f5c451; opacity: .18; font-size: 120px; }
+.eyebrow { letter-spacing: .22em; font-size: 10px; color: #e6c77a; font-weight: 800; }
+.hero h1 { margin: 14px 0 2px; font-size: clamp(30px,7vw,44px); letter-spacing: -.06em; }
+.hero p { margin: 0; color: #f5d98d; font-size: 20px; font-weight: 800; }
+.live { display: inline-block; margin-top: 20px; padding: 6px 13px; border: 1px solid #e7c56c; border-radius: 99px; color: #f5d98d; font-size: 10px; letter-spacing: .16em; font-weight: 800; }
+.panel { background: white; margin-top: 18px; padding: clamp(20px,5vw,32px); border-radius: 22px; box-shadow: 0 8px 28px #1018280d; }
+h2 { font-size: 21px; margin: 0 0 7px; letter-spacing: -.04em; }
+.hint, .footnote { color: #737987; font-size: 13px; line-height: 1.6; }
+label { display: block; margin: 23px 0 9px; font-size: 13px; font-weight: 800; }
+input { width: 100%; border: 1px solid #d9dde5; border-radius: 12px; padding: 15px; outline: none; text-transform: uppercase; }
+input:focus { border-color: #b58a31; box-shadow: 0 0 0 3px #b58a3120; }
+.teams { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.team { position: relative; min-height: 105px; padding: 14px; text-align: left; border: 1px solid #e2e5eb; border-radius: 14px; background: white; color: #171923; cursor: pointer; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.team.selected { border: 2px solid #b58a31; background: #fffbf1; padding: 13px; }
+.team-no { color: #9a7a38; font-size: 10px; letter-spacing: .12em; font-weight: 800; }
+.team strong { font-size: 17px; }
+.radio { position: absolute; right: 12px; top: 12px; width: 20px; height: 20px; border: 1px solid #c9ced8; border-radius: 50%; display: grid; place-items: center; font-size: 12px; }
+.selected .radio { background: #b58a31; color: white; border-color: #b58a31; }
+.submit { width: 100%; border: 0; border-radius: 13px; margin-top: 20px; padding: 16px; color: white; background: #171923; font-weight: 800; cursor: pointer; }
+.submit:disabled { opacity: .55; cursor: wait; }
+.notice { margin-top: 14px; padding: 12px; background: #fff2f0; color: #a13c32; border-radius: 10px; font-size: 13px; line-height: 1.5; }
+.footnote { text-align: center; margin: 12px 0 0; font-size: 11px; }
+.success { text-align: center; padding: 28px 5px; }
+.success p { color: #626978; line-height: 1.6; }
+.check { margin: 0 auto 16px; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; color: white; background: #16845b; font-size: 30px; }
+footer { text-align: center; color: #9298a4; font-size: 11px; padding: 22px 0 0; }
+@media (max-width: 420px) { .teams { gap: 8px; } .team { min-height: 94px; padding: 11px; } .team strong { font-size: 15px; } }
